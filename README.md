@@ -1,0 +1,2 @@
+# wowmax
+Copy Trading
